@@ -1,9 +1,13 @@
 
+import Products19 from './components/Procducts19'
 
-import SeriesList from './components/SeriesList.jsx'
-
-export default function App() {
+const App = () => {
   return (
-    <SeriesList />
-  );
+    <div>
+      <Products19 />
+    </div>
+  )
 }
+
+export default App
+
